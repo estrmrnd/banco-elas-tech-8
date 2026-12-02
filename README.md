@@ -4,7 +4,7 @@ Modelo de classificação para identificar transações fraudulentas antes que o
 
 ## Contexto
 
-O Banco Elas precisa barrar transações suspeitas no momento em que são realizadas. A base de dados reúne 1.298 transações simuladas entre maio e outubro de 2026, das quais cerca de 4% são fraudes. Cada equipe recebeu uma base com um tipo de golpe diferente, e o objetivo foi descobrir o padrão do golpe, treinar um modelo capaz de reconhecê-lo e disponibilizá-lo por meio de uma função de previsão.
+O Banco Elas precisa barrar transações suspeitas no momento em que são realizadas. A base de dados reúne 1.298 transações simuladas (os dados são sintéticos, gerados para fins didáticos, e não correspondem a clientes ou contas reais) entre maio e outubro de 2026, das quais cerca de 4% são fraudes. Cada equipe recebeu uma base com um tipo de golpe diferente, e o objetivo foi descobrir o padrão do golpe, treinar um modelo capaz de reconhecê-lo e disponibilizá-lo por meio de uma função de previsão.
 
 ## Principais resultados
 
