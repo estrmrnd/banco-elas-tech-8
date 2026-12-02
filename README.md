@@ -51,8 +51,8 @@ Na validação, reduzir o limiar de 0,5 para 0,3 identificou 2 fraudes a mais co
 ## Estrutura da pasta
 
 ```
+README.md
 ml/
-├── README.md
 ├── requirements.txt
 ├── banco_elas_equipe_8.ipynb   # notebook completo
 ├── transacoes_equipe_10.csv    # base de dados da equipe
