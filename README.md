@@ -4,7 +4,9 @@ Modelo de classificação para identificar transações fraudulentas antes que o
 
 ## Contexto
 
-O Banco Elas precisa barrar transações suspeitas no momento em que são realizadas. A base de dados reúne 1.298 transações simuladas (os dados são sintéticos, gerados para fins didáticos, e não correspondem a clientes ou contas reais) entre maio e outubro de 2026, das quais cerca de 4% são fraudes. Cada equipe recebeu uma base com um tipo de golpe diferente, e o objetivo foi descobrir o padrão do golpe, treinar um modelo capaz de reconhecê-lo e disponibilizá-lo por meio de uma função de previsão.
+O Banco Elas precisa barrar transações suspeitas no momento em que são realizadas. A base de dados reúne 1.298 transações simuladas entre maio e outubro de 2026, das quais cerca de 4% são fraudes. Cada equipe recebeu uma base com um tipo de golpe diferente, e o objetivo foi descobrir o padrão do golpe, treinar um modelo capaz de reconhecê-lo e disponibilizá-lo por meio de uma função de previsão.
+
+Os dados são sintéticos, gerados para fins didáticos, e não correspondem a clientes ou contas reais.
 
 ## Principais resultados
 
@@ -48,28 +50,28 @@ A função `prever` recebe uma transação em formato de dicionário e retorna a
 
 Na validação, reduzir o limiar de 0,5 para 0,3 identificou 2 fraudes a mais com 4 alarmes falsos. O nível intermediário permite aumentar a detecção sem bloquear clientes honestas.
 
-## Estrutura da pasta
+## Estrutura do repositório
 
 ```
-README.md
-ml/
-├── requirements.txt
-├── banco_elas_equipe_8.ipynb   # notebook completo
-├── transacoes_equipe_10.csv    # base de dados da equipe
-├── modelo_fraude.joblib        # modelo treinado (Random Forest)
-└── colunas.joblib              # colunas usadas no treino, na ordem esperada pelo modelo
+.
+├── README.md
+└── ml/
+    ├── banco_elas_equipe_8.ipynb   # notebook completo
+    ├── transacoes_equipe_10.csv    # base de dados da equipe
+    ├── modelo_fraude.joblib        # modelo treinado (Random Forest)
+    ├── colunas.joblib              # colunas usadas no treino, na ordem esperada pelo modelo
+    └── requirements.txt            # dependências
 ```
 
 ## Como executar
 
-1. Abra o notebook no Google Colab ou no Jupyter.
-2. Coloque o arquivo `transacoes_equipe_10.csv` no mesmo diretório do notebook.
-3. Execute todas as células em ordem. No Colab: *Ambiente de execução > Reiniciar e executar tudo*.
+1. Abra o notebook no Google Colab pelo botão no topo desta página ou no Jupyter.
+2. Execute todas as células em ordem. No Colab: *Ambiente de execução > Reiniciar e executar tudo*.
 
-Para execução local, instale as dependências com:
+A base de dados é carregada diretamente deste repositório, sem necessidade de upload. Para execução local, instale as dependências com:
 
 ```bash
-pip install -r requirements.txt
+pip install -r ml/requirements.txt
 ```
 
 ## Tecnologias
